@@ -13,6 +13,8 @@ Second task: `Print to serial from puck. Write to bluetooth from phone app, disp
 
 Third task: `Chat to another mbed from your mbed`
 
+- [ ] Suggested solutions for all tasks
+
 # Guides we need
 
 A lot of these can be inspired by guides on mbed.org and nordic pucks
