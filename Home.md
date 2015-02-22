@@ -27,3 +27,4 @@ A lot of these can be inspired by guides on mbed.org and nordic pucks
 - [ ] Master control panel / telephone app guide
 - [ ] How to use the puck library / guides on nordic pucks
 - [ ] Autoflash guide [Advanced]
+- [ ] Puck Central guide [Advanced]
