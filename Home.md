@@ -1,5 +1,9 @@
 Welcome to the mbed-ble-course wiki!
 
+# Useful links
+
+mbed firmware for nRF-DK (https://www.nordicsemi.com/eng/Products/nRF51-DK)
+
 # Guidelines for the course
 
 - 2 people on each team
